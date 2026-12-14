@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050609">
+  <meta name="description" content="akira.exe — curiosity with a command line. IT student exploring code, Linux, cybersecurity and systems.">
+  <title>akira.exe — curiosity with a command line.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <canvas id="binaryRain" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home">akira<span>.exe</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about" class="nav-link active">about</a>
+      <a href="#projects" class="nav-link">projects</a>
+      <a href="#stack" class="nav-link">toolbox</a>
+      <a href="#links" class="nav-link">elsewhere</a>
+    </nav>
+    <span class="live"><i></i> online / learning</span>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="prompt">~/profile $</span> whoami</p>
+        <h1>curiosity<br>with a <em>command line.</em></h1>
+        <p class="intro">IT student. Interested in systems, software, and understanding what happens beneath the surface.</p>
+        <p class="typed-line"><span id="typed"></span><span class="cursor">_</span></p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">explore projects <span>↘</span></a>
+          <a class="button secondary" href="https://github.com/nishinoya-akiraaa" target="_blank" rel="noreferrer">github ↗</a>
+        </div>
+      </div>
+      <div class="orbit-wrap" aria-label="Abstract black hole with orbital graphics">
+        <div class="binary-column binary-left" aria-hidden="true">01001000<br>11001010<br>00110101<br>10100110<br>01001101<br>11010010<br>00101011</div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="black-hole"><div class="hole-core"></div></div>
+        <div class="orbit-label label-a">EVENT HORIZON // 01</div>
+        <div class="orbit-label label-b">SIGNAL DETECTED</div>
+        <div class="eva-mark" aria-hidden="true"><span>人類補完計画</span><b>01</b><i>MAGI SYSTEM / ACTIVE</i></div>
+        <span class="crosshair">+</span>
+      </div>
+      <div class="hero-foot"><span>LOC: EARTH / INTERNET</span><span>SCROLL TO EXPLORE ↓</span><span>BUILD: IN PROGRESS</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-head"><span>01 / about</span><span>the person behind the terminal</span></div>
+      <div class="system-strip" aria-label="Fictional system status">
+        <span>NETWORK: CONNECTED</span><span>MAGI: STANDBY</span><span>SYNC: 99.8%</span><span>LOCAL TIME: UNKNOWN</span>
+      </div>
+      <div class="about-grid">
+        <div><h2>Learning by<br><em>building, breaking,</em><br>and rebuilding.</h2></div>
+        <div class="about-copy">
+          <p>I'm an IT student interested in how things work beneath the surface. I like taking systems apart, understanding the pieces, and building my own versions.</p>
+          <p>Currently exploring C/C++, Linux, cybersecurity, desktop applications and operating-system development.</p>
+          <div class="mini-terminal"><div class="terminal-bar"><b></b><b></b><b></b><span>akira@localhost: ~</span></div><code><span>akira@localhost</span>:~$ cat interests.txt<br>systems<br>open-source<br>experimentation<br><span class="terminal-green">keep_learning = true;</span></code></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head"><span>02 / projects</span><span>things in the workshop</span></div>
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="card-top"><span>01 — DESKTOP APP</span><span class="status">● building</span></div>
+          <div class="project-symbol">◉</div>
+          <h3>Spotify Floating Player</h3>
+          <p>A lightweight desktop companion for Spotify. Built with Electron and JavaScript, with playback controls and a compact floating interface.</p>
+          <div class="tags"><span>Electron</span><span>JavaScript</span><span>Spotify API</span></div>
+          <span class="card-foot">CURRENT BUILD / 001</span>
+        </article>
+        <article class="project-card">
+          <div class="card-top"><span>02 — OS CONCEPT</span><span class="status research">◌ research</span></div>
+          <div class="project-symbol">⌘</div>
+          <h3>Veyra OS</h3>
+          <p>A privacy-focused Linux desktop concept. Exploring system design, customization, desktop experience and OS architecture.</p>
+          <div class="tags"><span>Linux</span><span>Privacy</span><span>Research</span></div>
+          <span class="card-foot">RESEARCH PHASE / 002</span>
+        </article>
+      </div>
+      <p class="section-note">More experiments are in the works. No fake launch dates. Just builds.</p>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="section-head"><span>03 / toolbox</span><span>currently learning & using</span></div>
+      <div class="stack-grid">
+        <div class="stack-row"><span class="stack-label">LANGUAGES</span><div class="stack-items"><span>C</span><span>C++</span><span>JavaScript</span></div></div>
+        <div class="stack-row"><span class="stack-label">DEVELOPMENT</span><div class="stack-items"><span>Electron</span><span>HTML</span><span>CSS</span><span>Git</span></div></div>
+        <div class="stack-row"><span class="stack-label">ENVIRONMENTS</span><div class="stack-items"><span>Linux</span><span>Windows</span><span>macOS</span></div></div>
+      </div>
+    </section>
+
+    <section class="section links-section" id="links">
+      <div class="section-head"><span>04 / elsewhere</span><span>find me on the network</span></div>
+      <div class="link-grid">
+        <a href="https://github.com/nishinoya-akiraaa" target="_blank" rel="noreferrer"><span>GitHub</span><b>↗</b><small>code & experiments</small></a>
+        <a href="https://orcid.org/0009-0009-3610-0912" target="_blank" rel="noreferrer"><span>ORCID</span><b>↗</b><small>research identifier</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>akira.exe <i> // </i> curiosity with a command line.</span><span>LESS TALK. MORE BUILDS. <b>✦</b></span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
